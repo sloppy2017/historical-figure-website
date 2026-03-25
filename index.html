@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historical Figure Timeline Generator</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <i class="fas fa-history"></i>
+                <span>History Timeline</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#"><i class="fas fa-user"></i> Figures</a></li>
+                <li><a href="#"><i class="fas fa-book"></i> About</a></li>
+                <li><a href="#"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Discover Historical Figures Through Time</h1>
+                <p class="subtitle">Enter a name and explore their life journey with interactive timelines, photos, and videos.</p>
+                <div class="search-box">
+                    <input type="text" placeholder="Enter historical figure name (e.g., Leonardo da Vinci)">
+                    <button class="search-btn">
+                        <i class="fas fa-search"></i> Generate Timeline
+                    </button>
+                </div>
+                <p class="hero-note">Try: "Albert Einstein", "Cleopatra", "Winston Churchill"</p>
+            </div>
+            <div class="hero-image">
+                <div class="timeline-preview">
+                    <div class="timeline-line"></div>
+                    <div class="timeline-event" style="left: 20%;">
+                        <div class="event-dot"></div>
+                        <div class="event-label">Birth</div>
+                    </div>
+                    <div class="timeline-event" style="left: 50%;">
+                        <div class="event-dot"></div>
+                        <div class="event-label">Major Achievement</div>
+                    </div>
+                    <div class="timeline-event" style="left: 80%;">
+                        <div class="event-dot"></div>
+                        <div class="event-label">Death</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2>What You'll Discover</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <h3>Life Timeline</h3>
+                    <p>Interactive chronological visualization of key life events with detailed descriptions.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-images"></i>
+                    </div>
+                    <h3>Historical Photos</h3>
+                    <p>Curated collection of authentic photographs and portraits from different life periods.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Short Videos</h3>
+                    <p>5-second video summaries capturing the essence of the figure's legacy.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3>Rich Context</h3>
+                    <p>Historical background, cultural impact, and legacy information for deeper understanding.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-history"></i>
+                    <span>History Timeline</span>
+                </div>
+                <p class="footer-description">
+                    Bringing history to life through interactive timelines and multimedia content.
+                </p>
+                <div class="footer-links">
+                    <a href="#"><i class="fab fa-github"></i> GitHub</a>
+                    <a href="#"><i class="fas fa-question-circle"></i> Documentation</a>
+                    <a href="#"><i class="fas fa-envelope"></i> Contact</a>
+                </div>
+                <p class="copyright">
+                    &copy; 2026 Historical Figure Timeline Generator. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
