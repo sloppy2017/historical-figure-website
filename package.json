@@ -1,0 +1,23 @@
+{
+  "name": "historical-figure-timeline",
+  "version": "1.0.0",
+  "description": "A website that generates and displays historical figure timelines with photos and videos",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server .",
+    "build": "echo 'No build step required for static site'",
+    "test": "echo 'No tests specified'"
+  },
+  "keywords": [
+    "historical",
+    "timeline",
+    "website",
+    "ui-design",
+    "ux-design"
+  ],
+  "author": "UI Design Expert",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
